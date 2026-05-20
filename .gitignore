@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Large model/table artifacts
+*.pt
+*.pth
+*.safetensors
+*.bin
+models/
+checkpoints/
+
+# Local experiment cache
+experiment_results/*.pt
+.codebuddy/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

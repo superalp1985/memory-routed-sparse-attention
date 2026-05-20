@@ -1,0 +1,4 @@
+﻿condition,visible_pairs,candidate_pairs,candidate_ratio,highdim_qk_v_reduction,avg_route_ms_python,avg_refine_ms_python,avg_elapsed_ms,fallback_rows,note
+sparse_true_L0,918832,533321,0.5804336374875929,0.4195663625124071,271.0261499887565,1293.8634375223046,1857.675487499364,0,"high-dim attention score/value work scales by candidate_ratio; current Python route uses keep=96, hidden=1024, head_dim=128 and is not optimized."
+sparse_true_L0_L1,1837664,1076263,0.5856690885820259,0.41433091141797407,545.5417250541359,2803.29689998689,3680.095262505347,0,"high-dim attention score/value work scales by candidate_ratio; current Python route uses keep=96, hidden=1024, head_dim=128 and is not optimized."
+sparse_true_L0_L3,3675328,2144255,0.5834186771901718,0.4165813228098282,1100.0108624230052,5681.324249990212,7193.260037500295,0,"high-dim attention score/value work scales by candidate_ratio; current Python route uses keep=96, hidden=1024, head_dim=128 and is not optimized."
